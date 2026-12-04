@@ -1,4 +1,5 @@
 {
+  "manifest_version": 3,
   "id": "openmontage",
   "name": "OpenMontage Video Studio",
   "version": "1.0.0",
