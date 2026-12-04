@@ -1,0 +1,7 @@
+{
+  "id": "openmontage",
+  "name": "OpenMontage Video Studio",
+  "version": "1.0.0",
+  "description": "Agentic video production workflow using OpenMontage and FFmpeg",
+  "icon": "icon.svg"
+}
